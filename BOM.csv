@@ -7,11 +7,11 @@ Item,Category,Part,Details,Qty Used,Packs to Buy,Pack Contents,Price per Pack (U
 6,Drivetrain,50:1 Micro Metal Gearmotor HP 6V,Pololu #998,2,2,1,23.95,47.90,Pololu,https://www.pololu.com/product/998,Geared DC motor that drives one wheel
 7,Drivetrain,"BaneBots wheel, 2-3/8 x 0.6 in, 30A green",SKU T61P-243BG; 60.325 mm diameter,2,2,1,3.30,6.60,BaneBots,https://banebots.com/t61p-243bg/,Rubber-tread drive wheel that moves the robot
 8,Drivetrain,"BaneBots T61 hub, 3 mm shaft",SKU T61H-RM31,2,2,1,4.20,8.40,BaneBots,https://banebots.com/t61h-rm31/,Aluminum hub that mounts a wheel to a 3 mm motor shaft
-9,Drivetrain,"Ball bearing, MR63ZZ (3x6x2.5 mm)",Size and quantity not confirmed,2,2,1,3.18,6.36,RobotShop (Fingertech),https://www.robotshop.com/products/fingertech-plain-ball-bearing-mr63zz-3mm,Small shielded bearing that supports a rotating shaft with low friction
+9,Drivetrain,"Pololu Ball Caster with 3/4"" Metal Ball","Pololu #955; includes #2-56 screws, nuts and spacers",1,1,1,4.49,4.49,Pololu,https://www.pololu.com/product/955,Rolling ball support that holds up the robot as a third contact point alongside the two drive wheels
 10,Power,AA NiMH rechargeable battery,"Amazon Basics 2000 mAh, 1.2 V",6,1,8-pack,8.91,8.91,Amazon,https://www.amazon.com/dp/B00CWNMV4G,Rechargeable cell that powers the robot
 11,Power,AA/AAA NiMH battery charger,Amazon Basics,1,1,1,12.57,12.57,Amazon,https://www.amazon.com/dp/B00TOVTZ7K,Wall charger for the rechargeable AA cells
 12,Power,"6-AA battery holder, back-to-back",Pololu #1156,1,1,1,3.89,3.89,Pololu,https://www.pololu.com/product/1156,Holder that connects six AA cells in series to form the battery pack
 13,Wiring,USB-A to Micro-B cable,Programming and serial monitor,1,0,Self-supplied,0.00,0.00,Self-supplied,,Cable for uploading firmware and using the Serial Monitor
 14,Mechanical,"ELEGOO PLA filament, black, 1.75 mm",3D-printed chassis and mounts,1,1,1 kg spool,11.19,11.19,Amazon,https://www.amazon.com/dp/B0BM739JRF,Printing material for the robot chassis and mounts
 15,Mechanical,"M3 standoff, screw and nut kit",Board and part mounting,1,1,320-piece kit,14.15,14.15,Amazon,https://www.amazon.com/dp/B06Y5TJXY1,Hardware that mounts and spaces the boards and other parts
-,,TOTAL,,,,,,160.69,,,Excludes tax and shipping
+,,TOTAL,,,,,,158.82,,,Excludes tax and shipping

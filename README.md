@@ -4,7 +4,7 @@ A two-wheel robot built for a STEM competition. It pushes forward past a target 
 
 The firmware drives both wheels with a closed-loop PID controller. Two MT6701 magnetic encoders measure wheel travel, so the robot stops at the commanded distance even when the wheels or battery voltage change.
 
-**CAD:** [View the robot design in Onshape](https://cad.onshape.com/documents/299f5818a612338b9a07fa4c/w/ddd003f91212fb30e6fe7471/e/41376dde1b726e0963889ca8?renderMode=0&uiState=6affbaaf4404645c096092cf)
+**CAD:** [View the robot design in Onshape](https://cad.onshape.com/documents/299f5818a612338b9a07fa4c/w/ddd003f91212fb30e6fe7471/e/41376dde1b726e0963889ca8?renderMode=0&uiState=6affbaaf4404645c096092cf) · [Additional Onshape view](https://cad.onshape.com/documents/299f5818a612338b9a07fa4c/w/ddd003f91212fb30e6fe7471/e/6adc518e2010d833cc8f7b89?renderMode=0&uiState=6b0bd2b7a46ccc5fcf5340d2)
 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/ac84c4da-0355-4581-b962-3195c231e845" />
 
