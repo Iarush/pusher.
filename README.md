@@ -26,6 +26,10 @@ The robot ends about `TARGET_CM − REVERSE_CM` from the start (default 850 cm).
 
 Within each leg, the robot cruises at `CRUISE` duty, drops to `SLOW_DUTY` inside the last `SLOW_CM`, and uses PID to stop on the target. A heading loop trims the left and right motors so both wheels cover the same distance.
 
+## DEMO Link
+
+https://youtube.com/shorts/03gnrq5I11s?feature=share
+
 ## 2. Repository layout
 
 ```
